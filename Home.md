@@ -10,10 +10,16 @@
 - [新規プロジェクト作成ページ](pages/NewProject.md)
 - [プロジェクト編集ページ](pages/EditProject.md)
 
+### API仕様
+
+- [POST /api/signUp](api/signUp.md)
+- [POST /api/projects](api/projects/index.md)
+- [PUT /api/projects/{id}](api/projects/id.md)
+- [GET /api/auth/[...nextauth]](api/auth/NextAuth.md)
+
 ### 機能仕様
 
 - [認証 (Auth.md)](Auth.md)
 - [プロジェクト (Projects.md)](Projects.md)
 - [コーディング (Coding.md)](Coding.md)
-- [API (Api.md)](Api.md)
 - [コンポーネント (Components.md)](Components.md)
