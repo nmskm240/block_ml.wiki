@@ -2,7 +2,16 @@
 
 ## 目次
 
-- [ページ (Pages.md)](Pages.md)
+### ページ仕様
+
+- [トップページ](pages/Index.md)
+- [サインインページ](pages/SignIn.md)
+- [サインアップページ](pages/SignUp.md)
+- [新規プロジェクト作成ページ](pages/NewProject.md)
+- [プロジェクト編集ページ](pages/EditProject.md)
+
+### 機能仕様
+
 - [認証 (Auth.md)](Auth.md)
 - [プロジェクト (Projects.md)](Projects.md)
 - [コーディング (Coding.md)](Coding.md)
